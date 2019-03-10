@@ -21,6 +21,8 @@ Precisamos limitar as posições em que um inimigo pode andar na tela. A menor p
 Dica - utilize a seguinte função:
 ```javascript
 function limitaPosicao (posicao) {
+  // código da função
+}
 ```
 
 ### Exercício 1.3
