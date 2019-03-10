@@ -1,8 +1,8 @@
 ### Exercício 1
 
-Faça um programa que leia 3 números, some-os e exiba a média deles.
+Faça um programa que **leia** 3 números, some-os e exiba a média deles.
 
-Dica:
+Dica - lendo números:
 ```javascript
 // um "prompt" lê um número digitado pelo usuário e
 // atribui o resultado a variável "v1"
