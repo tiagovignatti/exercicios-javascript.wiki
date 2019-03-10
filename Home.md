@@ -2,6 +2,13 @@
 
 Faça um programa que leia 3 números, some-os e exiba a média deles.
 
+Dica:
+```javascript
+// um "prompt" lê um número digitado pelo usuário e atribui o resultado a variável "v1"
+var v1;
+v1 = Number (prompt ());
+```
+
 ### Exercício 2
 
 Faça um programa que leia 2 números, some-os e exiba uma mensagem com o resultado apenas **se** o resultado for maior que 100.
