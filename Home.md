@@ -1,6 +1,6 @@
 
 
-## 1. Funções
+## 1. Variáveis e Funções
 
 ### Exercício 1.1
 
@@ -17,6 +17,10 @@ v1 = Number (prompt ());
 ### Exercício 1.2
 
 ### Exercício 1.3
+
+Para um jogo, precisamos saber se um personagem morreu ou não depois de sofrer um ataque. Faça uma função que receba 2 parâmetros, DANO e SAUDE. A função deve retornar verdadeiro se o dano for matar o personagem (ou seja, deixar sua saúde menor ou igual a zero) e falso caso contrário.
+
+### Exercício 1.4
 
 Faça um programa que peça ao usuário uma temperatura em Fahrenheit, converta-a para graus Celsius e escreva o novo valor na tela. A fórmula de conversão de Fahrenheit (F) para Celsius é C = ( ( F - 32 ) * 5 ) / 9. Exemplo: 100 Fahrenheit = 37,77 Celsius.
 
