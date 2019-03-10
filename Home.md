@@ -13,6 +13,13 @@ Dica - lendo números:
 var v1;
 v1 = Number (prompt ());
 ```
+
+### Exercício 1.2
+
+### Exercício 1.3
+
+Faça um programa que peça ao usuário uma temperatura em Fahrenheit, converta-a para graus Celsius e escreva o novo valor na tela. A fórmula de conversão de Fahrenheit (F) para Celsius é C = ( ( F - 32 ) * 5 ) / 9. Exemplo: 100 Fahrenheit = 37,77 Celsius.
+
 ## 2. Condicionais _If_
 
 ### Exercício 2.1 
@@ -28,6 +35,8 @@ Escreva um programa que calcule e mostre a tabuada (até 10x) de um número qual
 
 ## 4. Loop
 
-### Exercício 4
+## 5. Vetores (array)
+
+### Exercício 5
 Faça um programa que leia um vetor numérico de 10 posições. Depois, ordene o vetor em ordem crescente e apresente os elementos ordenados.
 
