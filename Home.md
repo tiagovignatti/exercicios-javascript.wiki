@@ -4,7 +4,7 @@ Faça um programa que leia 3 números, some-os e exiba a média deles.
 
 ### Exercício 2
 
-Faça um programa que leia 2 números, some-os e exiba uma mensagem com o resultado apenas se o resultado for maior que 100.
+Faça um programa que leia 2 números, some-os e exiba uma mensagem com o resultado apenas **se** o resultado for maior que 100.
 
 ### Exercício 3
 Escreva um programa que calcule e mostre a tabuada (até 10x) de um número qualquer, digitado pelo usuário.
