@@ -4,10 +4,16 @@
 ...snip...    
 <a name="headers"/>
 ## Ferramentas
+
+### Aplicativos e sites para iniciar na programação
   
 codepen.io
 
 Chrome browser and DevTools
+
+### Abrindo o *console* (no codepen.io)
+
+(escrever algo sobre console)
 
 <a name="variaveis"/>
 
@@ -15,7 +21,18 @@ Chrome browser and DevTools
 
 ### Exercício 1.1
 
-Faça um programa que **leia** 3 números, some-os e exiba a média entre eles.
+Faça um programa que e **exiba** 3 números na tela.
+
+Dica - exibindo (ou "imprimindo") números na tela:
+
+```javascript
+var a = 23;
+console.log(a);
+```
+
+### Exercício 1.2
+
+Faça um programa que **leia** 3 números e exiba eles na tela.
 
 Dica - lendo números:
 ```javascript
@@ -25,7 +42,9 @@ var v1;
 v1 = Number (prompt ());
 ```
 
-### Exercício 1.2
+### Exercício 1.3
+
+Faça um programa que **leia** 3 números, some-os e **exiba** a média entre eles.
 
 ### Exercício 1.3
 
