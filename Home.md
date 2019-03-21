@@ -1,10 +1,21 @@
+##### Table of Contents  
+[Ferramentas](#headers)  
+[Variaveis e Funções](#emphasis)  
+...snip...    
+<a name="headers"/>
+## Ferramentas
+  
+codepen.io
 
+Chrome browser and DevTools
 
-## 1. Variáveis e Funções
+<a name="variaveis"/>
+
+## Variáveis e Funções
 
 ### Exercício 1.1
 
-Faça um programa que **leia** 3 números, some-os e exiba a média deles.
+Faça um programa que **leia** 3 números, some-os e exiba a média entre eles.
 
 Dica - lendo números:
 ```javascript
