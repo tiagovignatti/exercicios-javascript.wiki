@@ -21,7 +21,7 @@ Chrome browser and DevTools
 
 ### Exercício 1.1
 
-Faça um programa que e **exiba** 3 números na tela.
+Faça um programa que **exiba** 3 números na tela.
 
 Dica - exibindo (ou "imprimindo") números na tela:
 
@@ -32,7 +32,7 @@ console.log(a);
 
 ### Exercício 1.2
 
-Faça um programa que **leia** 3 números e exiba eles na tela.
+Faça um programa que **leia** 3 números e **exiba** eles na tela.
 
 Dica - lendo números:
 ```javascript
@@ -44,13 +44,13 @@ v1 = Number (prompt ());
 
 ### Exercício 1.3
 
-Faça um programa que **leia** 3 números, some-os e **exiba** a média entre eles.
+Faça um programa que **leia** 3 números, **some**-os e **exiba** a média entre eles.
 
 ### Exercício 1.3
 
 ### Exercício 1.4
 
-Faça um programa que peça ao usuário uma temperatura em Fahrenheit, converta-a para graus Celsius e escreva o novo valor na tela. A fórmula de conversão de Fahrenheit (F) para Celsius é C = ( ( F - 32 ) * 5 ) / 9. Exemplo: 100 Fahrenheit = 37,77 Celsius.
+Faça um programa que leia do usuário uma temperatura em Fahrenheit, converta-a para graus Celsius e escreva o novo valor na tela. A fórmula de conversão de Fahrenheit (F) para Celsius é C = ( ( F - 32 ) * 5 ) / 9. Exemplo: 100 Fahrenheit = 37,77 Celsius.
 
 ## 2. Condicionais (_if_, _else_)
 
