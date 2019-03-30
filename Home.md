@@ -9,6 +9,8 @@
   
 codepen.io
 
+rocketseat.com.br
+
 Chrome browser and DevTools
 
 ### Abrindo o *console* (no codepen.io)
