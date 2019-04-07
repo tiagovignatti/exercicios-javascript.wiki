@@ -1,12 +1,3 @@
-##### Table of Contents  
-[Variaveis e Funções](#variaveis)
-[Condicionais](#cond)  
-
-[Ferramentas](#ferramentas)  
-
-...snip...
-
-<a name="variaveis"/>
 ## Variáveis e Funções
 
 ### Exercício 1.1
