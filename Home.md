@@ -1,24 +1,12 @@
 ##### Table of Contents  
-[Ferramentas](#headers)  
-[Variaveis e Funções](#emphasis)  
-...snip...    
-<a name="headers"/>
-## Ferramentas
+[Variaveis e Funções](#variaveis)
+[Condicionais](#cond)  
 
-### Aplicativos e sites para iniciar na programação
-  
-codepen.io
+[Ferramentas](#ferramentas)  
 
-rocketseat.com.br
-
-Chrome browser and DevTools
-
-### Abrindo o *console* (no codepen.io)
-
-(escrever algo sobre console)
+...snip...
 
 <a name="variaveis"/>
-
 ## Variáveis e Funções
 
 ### Exercício 1.1
@@ -59,6 +47,7 @@ A média entre 'n' números, é a some dos 'n' números divididos por 'n'
 
 Faça um programa que leia do usuário uma temperatura em Fahrenheit, converta-a para graus Celsius e escreva o novo valor na tela. A fórmula de conversão de Fahrenheit (F) para Celsius é C = ( ( F - 32 ) * 5 ) / 9. Exemplo: 100 Fahrenheit = 37,77 Celsius.
 
+<a name="cond"/>
 ## 2. Condicionais (_if_, _else_)
 
 ### Exercício 2.1 
@@ -107,4 +96,20 @@ Escreva um programa que calcule e mostre a tabuada (até 10x) de um número qual
 
 ### Exercício 5
 Faça um programa que leia um vetor numérico de 10 posições. Depois, ordene o vetor em ordem crescente e apresente os elementos ordenados.
+
+
+<a name="ferramentas"/>
+## Ferramentas
+
+### Para iniciar na programação
+  
+codepen.io
+
+rocketseat.com.br
+
+Chrome browser and DevTools
+
+### Abrindo o *console* (no codepen.io)
+
+(escrever algo sobre console)
 
